@@ -1,0 +1,30 @@
+{
+  "name": "Aniverse",
+  "short_name": "Aniverse",
+  "id": "/gojo/nanami.html",
+  "start_url": "nanami.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ff0000",
+  "icons": [
+    {
+      "src": "iii.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "mobile.png",
+      "sizes": "720x1280",
+      "type": "image/png"
+    }
+  ]
+}

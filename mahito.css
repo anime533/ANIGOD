@@ -1,0 +1,96 @@
+/* Base Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  color: white; /* Default text color for better visibility on black background */
+}
+
+/* Container holding image and synopsis side by side */
+.top-container {
+  display: flex;
+  align-items: flex-start;
+  max-width: 700px;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+/* Banner image */
+.banner img {
+  height: 300px;
+  width: 200px;
+  border-radius: 5px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Synopsis box next to image */
+.synopsis-container {
+  background-color: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  flex: 1;
+  text-align: left;
+  color: red; /* Text inside synopsis box */
+}
+
+.synopsis-container h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 20px;
+  /* color inherited from .synopsis-container */
+}
+
+.synopsis-container p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+  /* color inherited from .synopsis-container */
+}
+
+/* Video Player */
+.video-container {
+  display: flex;          /* Flexbox enabled */
+  justify-content: center; /* Center horizontally */
+  align-items: center;     /* Center vertically */
+  text-align: center;      /* Fallback */
+  margin: 20px auto 40px auto;
+  max-width: 800px;
+  height: 800px;           /* Match iframe height for vertical centering */
+}
+
+iframe {
+  width: 80%;
+  height: 100%;            /* Fill .video-container height */
+  max-width: 800px;
+  border: none;
+}
+
+/* Episode Buttons */
+.episode-buttons {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.episode-buttons button {
+  padding: 10px 20px;
+  margin: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: #e0e0e0;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.episode-buttons button:hover {
+  background-color: #ccc;
+  transform: scale(1.05);
+}
+
+.episode-buttons button.active {
+  background-color: #222;
+  color: #fff;
+}

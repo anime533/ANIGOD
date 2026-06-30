@@ -1,0 +1,65 @@
+body {
+    background-color: black;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p {
+    text-align: center;
+    font-size: 80px;
+    color: red;
+    margin-bottom: 10px;
+}
+
+/* 🔍 Search Bar */
+.search-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#searchBar {
+    padding: 12px;
+    width: 50%;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 2px solid red;
+    background-color: #111;
+    color: white;
+}
+
+/* 🖼️ Image Grid */
+.image-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.image-row img {
+    width: 250px;
+    height: 350px;
+    border: 2px solid white;
+    border-radius: 10px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.image-row img:hover {
+    transform: scale(1.05);
+    border-color: red;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+    p {
+        font-size: 50px;
+    }
+
+    #searchBar {
+        width: 80%;
+    }
+
+    .image-row img {
+        width: 180px;
+        height: 250px;
+    }
+}

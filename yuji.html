@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read Manga</title>
+    <link rel="stylesheet" href="fushi.css">
+</head>
+<body>
+
+    <b><p>READ MANGA</p></b>
+
+    <!-- 🔍 Sticky Search Bar -->
+    <div class="search-container">
+        <input type="text" id="searchBar" placeholder="Search manga..." onkeyup="searchManga()">
+    </div>
+
+    <!-- 🖼️ Manga Gallery -->
+    <div class="image-row" id="jujutsu kaisen">
+        <a href="https://mangaplus.shueisha.co.jp/viewer/1001279?timestamp=1760424386481" data-name="jujutsu kaisen">
+            <img src="https://i.pinimg.com/736x/2c/5b/ef/2c5befaacf2b7e1c6988096ac6b12313.jpg" alt="Jujutsu Kaisen">
+        </a>
+        <a href="aot.html" data-name="attack on titan">
+            <img src="https://preview.redd.it/aot-vol-1-manga-cover-redraw-by-me-v0-qpxmev5jfuf91.jpg?auto=webp&s=7d1872f99bc25b7da58622d1f9584919936c1471" alt="Attack On Titan">
+        </a>
+        <a href="https://mangaplus.shueisha.co.jp/viewer/1000397?timestamp=1760424759224" data-name="naruto">
+            <img src="https://static.wikia.nocookie.net/naruto/images/6/63/Artbook_2.png/revision/latest?cb=20150203192914" alt="Naruto">
+        </a>
+        <a href="kimetsu.html" data-name="demon slayer">
+            <img src="https://images.squarespace-cdn.com/content/v1/571abd61e3214001fb3b9966/1620077666495-HMS97TLBY2L7C9L6AG73/Demon+Slayer+Coloring+Books" alt="Demon Slayer">
+        </a>
+        <a href="ebay.html" data-name="dragon ball">
+            <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/3eb70ccc-e7ad-4e1a-87fa-f97df9ef1c52/dagos1o-d6c46e81-b9c0-4dff-8413-0a306fa41037.jpg" alt="Dragon Ball">
+        </a>
+        <a href="pinimg.html" data-name="my hero academia">
+            <img src="https://static.animecorner.me/2024/11/1731557253-765ce5bd47ad1b39d164b4217dfb605d.jpg" alt="My Hero Academia">
+        </a>
+        <a href="https://mangaplus.shueisha.co.jp/viewer/1000486?timestamp=1760423617653" data-name="one piece" target="_blank">
+            <img src="https://th.bing.com/th/id/OIP.G7KZ4eKlBv_Tk35aueyeNAHaJy?w=208&h=275&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3" alt="One Piece">
+        </a>
+        <a href="anotherpage2.html" data-name="bleach">
+            <img src="https://th.bing.com/th/id/OIP.4SY1FQIaxWRi2GS0rwG25wHaKe?w=208&h=294&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3" alt="Bleach">
+        </a>
+        <a href="fma.html" data-name="fullmetal alchemist">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.P-nC0K-N-qTO-BKR5HE0CgAAAA?cb=12&pid=ImgDet&w=184&h=258&c=7&dpr=1.3&o=7&rm=3" alt="Fullmetal Alchemist">
+        </a>
+        <a href="fma.html" data-name="Gachiakuta">
+            <img src="https://th.bing.com/th/id/OIP.qcwDdn5rzluJu26ohMdXBwHaLH?w=204&h=306&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3" alt="Gachiakuta">
+        </a>
+        <a href="fma.html" data-name="Soul eater">
+            <img src="https://th.bing.com/th/id/OIP.bub4KwSRNvhB1al8-23jiQHaK5?w=206&h=303&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3" alt="Soul eater">
+        </a>
+        <a href="fma.html" data-name="sakamoto Days">
+            <img src="https://th.bing.com/th/id/OIP.Wxh7o3dhMfvj4AIgPPpv6QHaLH?w=204&h=306&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3" alt="sakamoto Days">
+        </a>
+    </div>
+
+    <center><button onclick="window.location.href='sukuna.html'">Go to Home</button></center>
+
+   <script>
+    function searchManga() {
+        const input = document.getElementById('searchBar').value.toLowerCase().trim();
+        const items = document.querySelectorAll('#mangaGallery a');
+        items.forEach(item => {
+            const name = (item.getAttribute('data-name') || '').toLowerCase();
+            item.style.display = name.includes(input) ? '' : 'none';
+        });
+    }
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    background: radial-gradient(ellipse at top, #1a0000, #000000 70%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Layout container – keeps buttons side-by-side */
+.container{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Common button style */
+.btn1, .btn2 { 
+    border: none;
+    cursor: pointer;
+    border-radius: 16px;
+    color: #ff4444; /* fixed color declaration */
+    font-size: 48px;
+    letter-spacing: 2px;
+    font-weight: 700;
+
+    width: 420px;
+    height: 520px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: linear-gradient(145deg,#2b0000,#000000);
+    box-shadow:
+        0 0 25px #ff1e1e,
+        0 0 60px rgba(255,0,0,0.45);
+    transition: 0.3s ease;
+    backdrop-filter: blur(2px);
+    border: 2px solid rgba(255,0,0,0.4);
+}
+
+/* Hover — deeper red glow and glowing text */
+.btn1:hover, .btn2:hover {
+    color: #ffffff;
+    transform: scale(1.04);
+
+    box-shadow:
+        0 0 35px #ff4444,
+        0 0 90px rgba(255,0,0,0.9),
+        inset 0 0 20px rgba(255,0,0,0.4);
+
+    /* Glowing text effect */
+    text-shadow:
+        0 0 5px #ff4444,
+        0 0 10px #ff1e1e,
+        0 0 20px #ff0000,
+        0 0 40px rgba(255,0,0,0.7);
+}
+
+
+/* Button images (dark cinematic) */
+.btn1{
+    background-image: url('https://i.pinimg.com/736x/22/1c/8e/221c8e898aeee45d6ec6cca3a0fed99e.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.btn2{
+    background-image: url('https://wallpapers.com/images/featured/manga-bm23qxb4xo77mf44.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Tablet */
+@media (max-width: 900px){
+    .btn1, .btn2{
+        width: 360px;
+        height: 460px;
+        font-size: 34px;
+    }
+}
+
+/* Mobile – stacked but centered */
+@media (max-width: 600px){
+    .container{
+        flex-direction: column;
+    }
+
+    .btn1, .btn2{
+        width: 95%;
+        height: 400px;
+        font-size: 28px;
+    }
+}

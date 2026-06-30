@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anime Watch Page</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    padding: 20px;
+    background: #0a0a0a;
+    border-bottom: 2px solid red;
+}
+
+.header img {
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 20px red;
+}
+
+.info {
+    margin-left: 20px;
+}
+
+.title {
+    font-size: 40px;
+    color: red;
+    text-shadow: 0 0 10px red;
+}
+
+.synopsis {
+    font-size: 25px;
+    max-width: 500px;
+    margin-top: 10px;
+    color: #ccc;
+}
+
+.meta {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #aaa;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* VIDEO */
+.video-box video {
+    width: 100%;
+    height: 80vh;
+    border: 2px solid red;
+    box-shadow: 0 0 15px red;
+}
+
+/* EPISODES */
+.episodes {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.ep {
+    padding: 10px;
+    background: #111;
+    border: 1px solid red;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.ep:hover {
+    box-shadow: 0 0 10px red;
+}
+
+.ep.active {
+    background: red;
+    color: black;
+}
+
+/* BUTTONS */
+button {
+    background: black;
+    border: 1px solid red;
+    color: white;
+    font-size: 14px;
+    padding: 8px 12px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: 0 0 10px red;
+}
+
+/* QUALITY */
+.quality {
+    text-align: center;
+}
+
+/* RECOMMEND */
+.recommend {
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.recommend h2 {
+    color: red;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #111;
+    border: 1px solid red;
+    box-shadow: 0 0 10px red;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <img src="https://asia.sega.com/kimetsu_hinokami2/assets/img/top/kv.jpg" alt="Demon Slayer Poster">
+
+    <div class="info">
+        <div class="title">Demon Slayer Infinity Castle Arc</div>
+        <div class="synopsis">
+          Demon Slayer: Kimetsu no Yaiba is a dark fantasy adventure set in Taishō-era Japan, following Tanjiro Kamado’s quest to avenge his family and restore his demon-turned sister Nezuko’s humanity. 
+        </div>
+        <div class="meta">
+            ⭐ Rating: 9/10 <br>
+            Cast: Kamado Tanjiro, Nezuko, Zenitsu Agatsuma, Inosuke Hashibira.
+        </div>
+    </div>
+</div>
+
+<!-- VIDEO -->
+<div class="video-box">
+
+    <input type="file" id="videoPicker" accept="video/*">
+
+    <br><br>
+
+    <video id="player" controls></video>
+
+</div>
+
+    <!-- EPISODES -->
+      <div class="ep active" onclick="playEpisode(this)">Season 4</div>
+</div>
+
+<!-- QUALITY -->
+<div class="quality">
+    <button onclick="setQuality('360p.mp4')">360p</button>
+    <button onclick="setQuality('480p.mp4')">480p</button>
+    <button onclick="setQuality('720p.mp4')">720p</button>
+    <button onclick="setQuality('1080p.mp4')">1080p</button>
+</div>
+
+<!-- RECOMMEND -->
+<div class="recommend">
+    <h2>Recommended Anime</h2>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BZjliODY5MzQtMmViZC00MTZmLWFhMWMtMjMwM2I3OGY1MTRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Attack on Titan Poster">
+            <p>Attack on Titan</p>
+        </div>
+
+        <div class="card">
+            <img src="https://www.ixpap.com/images/2025/07/Gachiakuta-Wallpaper-4.jpg" alt="Gachiakuta Poster">
+            <p>Gachiakuta</p>
+        </div>
+
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BMTNjNGU4NTUtYmVjMy00YjRiLTkxMWUtNzZkMDNiYjZhNmViXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="One Piece Poster">
+            <p>One Piece</p>
+        </div>
+
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BNTk3MDA1ZjAtNTRhYS00YzNiLTgwOGEtYWRmYTQ3NjA0NTAwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Naruto Poster">
+            <p>Naruto</p>
+        </div>
+    </div>
+</div>
+
+<script>
+const picker = document.getElementById("videoPicker");
+const player = document.getElementById("player");
+
+picker.addEventListener("change", function (e) {
+    const file = e.target.files[0];
+
+    if (file) {
+        player.src = URL.createObjectURL(file);
+        player.play();
+    }
+});
+
+function playEpisode(el) {
+    picker.click();
+
+    document.querySelectorAll(".ep").forEach(ep => ep.classList.remove("active"));
+    el.classList.add("active");
+}
+
+function setQuality() {
+    alert("Quality selection is not available for local videos.");
+}
+</script>
+
+</body>
+</html>

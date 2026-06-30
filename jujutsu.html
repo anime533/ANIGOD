@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jujutsu Kaisen Episode Viewer</title>
+  <link rel="stylesheet" href="mahito.css" />
+</head>
+<body>
+
+<div class="container">
+  <h1>Jujutsu Kaisen Episode Viewer</h1>
+
+  <div class="episode-buttons">
+    <button onclick="changeEpisode(0, this)" class="active">Episode 1</button>
+    <button onclick="changeEpisode(1, this)">Episode 2</button>
+    <button onclick="changeEpisode(2, this)">Episode 3</button>
+    <button onclick="changeEpisode(3, this)">Episode 4</button>
+    <button onclick="changeEpisode(4, this)">Episode 5</button>
+  </div>
+
+  <iframe
+    id="videoPlayer"
+    src="https://www.youtube.com/embed/jrCFNTB-878?si=nosvUVpUWVinEuR_"
+    title="YouTube video player"
+    allowfullscreen
+  ></iframe>
+
+  <div id="synopsisBox" class="synopsis-box">
+    <!-- Dynamic content injected here -->
+  </div>
+</div>
+
+<script src="okkatsu.js"></script>
+</body>
+</html>

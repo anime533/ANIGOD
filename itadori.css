@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url("https://i.imgur.com/ksbJv2P.jpeg") center/cover;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  font-size: 24px;
+  color: #ff8a00;
+}
+
+.login-btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #ff8a00;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  top: 20%;
+  width: 60%;
+  margin: auto;
+}
+
+.hero-content h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.option-buttons {
+  margin: 18px 0;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.left-btn, .right-btn {
+  padding: 10px 22px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.left-btn { background: #ff8a00; }
+.right-btn { background: #222; color: white; }
+
+.trial-btn {
+  padding: 10px 25px;
+  margin-top: 10px;
+  border-radius: 20px;
+  border: none;
+  background: white;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* PREMIUM SECTION */
+.premium {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.card {
+  width: 220px;
+  padding: 20px;
+  border-radius: 14px;
+  background: #111;
+  border: 1px solid #ff8a00;
+}
+
+.highlight {
+  background: #ff8a00;
+  color: black;
+}
+
+.card button {
+  width: 100%;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+}
+
+/* POSTER ROW */
+.watch {
+  padding: 50px 0;
+  text-align: center;
+}
+
+.poster-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  width: 80%;
+  margin: 20px auto;
+}
+
+.poster-row img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* FEATURES */
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 40px 60px;
+  gap: 10px;
+}
+
+.feature {
+  background: #111;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* FAQ */
+.faq {
+  width: 70%;
+  margin: auto;
+  padding: 40px 0;
+}
+
+.faq-item {
+  margin: 10px 0;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 12px;
+  background: #111;
+  border: none;
+  color: white;
+  text-align: left;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.faq-answer {
+  padding: 10px;
+  display: none;
+  background: #181818;
+  border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #080808;
+  margin-top: 20px;
+}

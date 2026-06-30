@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Roboto+Condensed:wght@400;700&display=swap');
+
+body{
+  margin:0;
+  background:#000;
+  color:#fff;
+  font-family:'Roboto Condensed', sans-serif;
+  overflow:hidden;
+}
+
+/* Red ambient glow background */
+.overlay{
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(circle at 40% 20%, rgba(255,0,0,.25), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(255,0,0,.2), transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(255,0,0,.18), transparent 40%);
+  filter:blur(40px);
+  z-index:-1;
+}
+
+/* Center hero area */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:0 20px;
+}
+
+/* Stranger Things–style title */
+.title{
+  font-family:'Cinzel', serif;
+  font-size:68px;
+  letter-spacing:6px;
+  color:#ff2a2a;
+  text-shadow:
+    0 0 14px rgba(255,0,0,.9),
+    0 0 30px rgba(255,0,0,.6);
+  margin:0 0 10px;
+}
+
+/* Subtitle */
+.tagline{
+  font-size:20px;
+  letter-spacing:2px;
+  color:#ffb3b3;
+  opacity:.9;
+  margin-bottom:35px;
+}
+
+/* Buttons */
+.btn-group{
+  display:flex;
+  gap:18px;
+}
+
+.btn{
+  padding:14px 26px;
+  font-size:16px;
+  letter-spacing:2px;
+  border-radius:14px;
+  border:2px solid rgba(255,0,0,.5);
+  background:#120000;
+  color:#ff4a4a;
+  cursor:pointer;
+  transition:.35s;
+  box-shadow:
+    0 0 18px rgba(255,0,0,.45),
+    inset 0 0 10px rgba(255,0,0,.25);
+}
+
+.btn:hover{
+  color:#fff;
+  transform:scale(1.06);
+  border-color:#ff0000;
+  box-shadow:
+    0 0 26px rgba(255,0,0,.9),
+    0 0 60px rgba(255,0,0,.55),
+    inset 0 0 18px rgba(255,0,0,.45);
+}
+
+/* Outline variant */
+.btn.outline{
+  background:transparent;
+  color:#ff7777;
+}
+
+.btn.outline:hover{
+  background:#1a0000;
+}

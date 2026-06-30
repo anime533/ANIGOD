@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Crystal Login</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI, Poppins, sans-serif;}
+
+body{
+  height:100vh;
+  background:#0b0b10;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+}
+
+/* Crystal Background */
+.crystal-area{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
+}
+.crystal{
+  position:absolute;
+  width:10px;
+  height:14px;
+  background:linear-gradient(45deg,#ff0000,#ee2d2d);
+  clip-path:polygon(50% 0%,100% 35%,75% 100%,25% 100%,0 35%);
+  opacity:0.8;
+  filter:drop-shadow(0 0 6px #ff0000);
+  animation:fall linear infinite;
+}
+@keyframes fall{
+  0%{transform:translateY(-20px) rotate(0deg);}
+  100%{transform:translateY(110vh) rotate(360deg);}
+}
+
+/* Login Card */
+.container{
+  padding:28px 34px;
+  width:330px;
+  border-radius:18px;
+  backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,.12);
+  background:rgba(255,255,255,.05);
+  box-shadow:0 0 18px rgba(255,0,0,.25);
+  animation:fadeUp .8s ease both;
+}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(20px);}
+  to{opacity:1;}
+}
+
+.container h2{
+  margin-bottom:12px;
+  letter-spacing:.5px;
+}
+
+.input-group{margin:12px 0;}
+.input-group label{font-size:12px;opacity:.85;}
+.input-group input{
+  width:100%;margin-top:6px;padding:9px 10px;
+  border-radius:8px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(0,0,0,.35);color:#fff;
+}
+.input-group input:focus{outline:none;border-color:#e72020;box-shadow:0 0 8px hsl(0, 98%, 49%);}
+
+.btn{
+  width:100%;padding:9px 0;margin-top:10px;
+  border-radius:10px;border:none;cursor:pointer;
+  background:linear-gradient(90deg,#fa0404,#eb2626);
+  color:#fff;font-weight:600;letter-spacing:.3px;
+  transition:.25s;
+}
+.btn:hover{transform:translateY(-1px);box-shadow:0 0 10px #ff4d4d;}
+
+.alt-text{
+  margin-top:12px;text-align:center;font-size:13px;opacity:.9;
+}
+.alt-text a{
+  color:#ff0000;text-decoration:none;font-weight:600;
+}
+.alt-text a:hover{text-decoration:underline;}
+</style>
+</head>
+
+<body>
+
+<div class="crystal-area" id="crystalArea"></div>
+
+<div class="container">
+  <h2>Login</h2>
+
+  <div class="input-group">
+    <label>Email</label>
+    <input type="email" placeholder="Enter your email">
+  </div>
+
+  <div class="input-group">
+    <label>Password</label>
+    <input type="password" placeholder="Enter your password">
+  </div>
+
+  <button class="btn" onclick="goToMain()">Login</button>
+
+  <p class="alt-text">
+    Don’t have an account? <a href="megumi.html">Sign up</a>
+  </p>
+</div>
+
+<script>
+// Redirect after login
+function goToMain(){
+  window.location.href = "sukuna.html"; // change to your main page
+}
+
+// Generate falling crystals
+const area = document.getElementById("crystalArea");
+for(let i=0;i<45;i++){
+  const c=document.createElement("div");
+  c.className="crystal";
+  const size=Math.random()*10+6;
+  c.style.width=size+"px";
+  c.style.height=(size+4)+"px";
+  c.style.left=Math.random()*100+"vw";
+  c.style.animationDuration=(Math.random()*4+4)+"s";
+  c.style.animationDelay=Math.random()*4+"s";
+  area.appendChild(c);
+}
+</script>
+
+</body>
+</html>
